@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <title>Document</title>
+</head>
+<body>
+  <nav class="w-full bg-white py-4 shadow-sm">
+  <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+
+    <!-- Left: Logo -->
+    <div class="flex items-center space-x-2">
+      <img src="logo.png" alt="logo" class="h-8">
+      <!-- <h1 class="text-xl font-semibold text-blue-600">HealNet</h1> -->
+    </div>
+
+    <!-- Center: Menu -->
+    <ul class="flex items-center space-x-8 text-gray-700 font-medium">
+      <li><a href="#" class="hover:text-blue-600">Home</a></li>
+      <li><a href="#" class="hover:text-blue-600">Services</a></li>
+      <li><a href="#" class="hover:text-blue-600">Find Doctors</a></li>
+      <li><a href="#" class="hover:text-blue-600">About Us</a></li>
+      <li><a href="#" class="hover:text-blue-600">Blog</a></li>
+      <li><a href="#" class="hover:text-blue-600">Contact Us</a></li>
+    </ul>
+
+    <!-- Right: Button -->
+    <a href="#" class="bg-blue-500 text-white px-5 py-2 rounded-md bg-gradient-to-br from-blue-300 via-white-400 to-blue-700 hover:bg-blue-600">
+      Join us
+    </a>
+
+  </div>
+</nav>
+
+
+
+<!-- (((((((((((((((((hero section))))))))))))))))) -->
+
+
+<section class="w-full bg-white py-20">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+    <!-- LEFT CONTENT -->
+    <div>
+
+      <!-- Heading -->
+      <h1 class="text-5xl font-semibold leading-tight text-gray-900">
+        Your <span class="text-blue-600">trusted partner</span><br>
+        in digital healthcare.
+      </h1>
+
+      <!-- Paragraph -->
+      <p class="mt-6 text-gray-600 leading-relaxed">
+       <span class="text-blue-600 font-medium"> Empowering Your Health at Every Step.</span> Experience personalized modern
+        healthcare from the comfort of your home. Connect with  <span class="text-blue-600 font-medium">certified doctors</span>,
+        manage prescriptions, and schedule appointments with ease.
+        Ready to take control of your health?
+        <span class="text-blue-600 font-medium">Get Started</span>
+      </p>
+
+      <!-- CTA Button -->
+      <div class="mt-8">
+        <a href="#"
+           class="bg-gradient-to-br from-blue-300 via-white-400 to-blue-700 text-white px-6 py-3 rounded-md hover:bg-blue-600 text-lg font-medium">
+          Book an appointment
+        </a>
+      </div>
+
+      <!-- Trusted Logos -->
+      <div class="mt-10">
+        <p class="text-gray-500 text-sm mb-3">
+          Trusted by millions across the globe
+        </p>
+        <img src="/Group 10.png" alt="">
+        <div class="flex items-center space-x-6 text-3xl text-gray-700">
+          <i class="fa-brands fa-amazon"></i>
+          <i class="fa-brands fa-apple"></i>
+          <i class="fa-brands fa-google"></i>
+          <i class="fa-brands fa-notion"></i>
+          <i class="fa-brands fa-spotify"></i>
+          <i class="fa-brands fa-slack"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT HERO IMAGE -->
+    <div class="flex justify-center relative">
+        <img src="Group 1.png" alt="doctor" width="400px">
+</div>
+
+  </div>
+</section>
+
+
+
+
+
+<!-- (((((((((((((appointment section))))))))))) -->
+
+<section class="w-full py-10 flex justify-center">
+  <div class="text-blue-600 w-full max-w-5xl bg-white shadow-lg rounded-2xl px-8 py-14 border-2 border-blue-300">
+
+    <h2 class="text-3xl font-medium text-blue-700 mb-10">
+      Easily book an appointment in 3 simple steps.
+    </h2>
+
+    <form class="grid grid-cols-1 md:grid-cols-4 gap-6">
+
+      <!-- ((((((Email))))))) -->
+      <div>
+        <label class="block mb-2 ml-6 font-medium text-gray-400">✉️&nbsp;Email Address</label>
+        <div class="relative">
+          <input 
+            type="email" 
+            placeholder="Enter Email"
+            class=" text-gray-400 pl-12 py-3 rounded-xl border border-gray-300 focus:border-gray-500 
+                   focus:ring-2 focus:ring-blue-300 outline-none"
+            required
+          >
+        </div>
+      </div>
+
+      <!--((((((((Phone))))))) -->
+      <div>
+        <label class="block mb-2 ml-6 font-medium text-gray-400">📞&nbsp;Contact Number</label>
+        <div class="relative">
+          <span class="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-lg"></span>
+          <input 
+            type="tel" 
+            placeholder="Enter Phone Number"
+            class=" text-gray-400 w-full pl-12 py-3 rounded-xl border border-gray-300 focus:border-blue-500 
+                   focus:ring-2 focus:ring-blue-300 outline-none"
+            required
+          >
+        </div>
+      </div>
+
+      <!--(((((((( Date ))))))))-->
+      <div>
+        <label class="block mb-2 ml-6 font-medium text-gray-400">📅 &nbsp; Select Date</label>
+        <div class="relative">
+          <span class="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 text-lg"></span>
+          <input 
+            type="date"
+            class=" w-full pl-12 py-3 rounded-xl border border-gray-300 text-gray-300 
+                   focus:border-blue-500 focus:ring-2 focus:ring-blue-300 outline-none"
+            required
+          >
+        </div>
+      </div>
+
+      <!--((((((((Button )))))))) -->
+      <div class="flex items-end">
+        <button class="w-40 bg-blue-500 hover:bg-blue-600 text-white font-semibold py-3 rounded-xl transition">
+          Book Now
+        </button>
+      </div>
+
+    </form>
+  </div>
+</section>
+
+
+<!-- ((((((((((((((((((((((((((cards)))))))))))))))))))))))))) -->
+
+
+  <style>
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .card {
+      animation: fadeUp 0.7s ease forwards;
+    }
+  </style>
+   <section class="w-full py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h1 class="text-4xl font-bold text-gray-900">Top <span class="text-blue-500">Services</span> we offer</h1>
+      <p class="text-gray-400 mt-4 text-lg">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate,beatae<br> distinctio! Libero quam perspiciatis dignissimos laborum veniam excepturi error eius!
+      </p>
+    </div>
+  </section>
+  <section class="max-w-6xl mx-auto px-6 mt-16">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- FIRST CARD (BIGGER / WIDER CARD) -->
+      <div class="md:col-span-2 card delay-[100ms] bg-white h-64 border-2 border-blue-300 rounded-2xl shadow-md p-6 
+                  hover:-translate-y-2 hover:shadow-xl transition-all opacity-0 translate-y-6">
+        <h3 class="text-xl font-semibold text-blue-600">Online Consulations</h3>
+        <p class="mt-2 text-gray-500 text-sm">
+         Lorem ipsum dolor sit amet consectetur, adipisicing elit. Architecto <br>dignissimos ipsam saepe dicta voluptatum quo. Accusamus molestiae itaque <br>accusantium minus, iusto quia molestias hic enim eaque harum dolorum saepe 
+        </p>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card delay-[200ms] bg-white h-64 rounded-2xl shadow-md p-6 border-2 border-blue-300
+                  hover:-translate-y-2 hover:shadow-xl transition-all opacity-0 translate-y-6">
+        <h3 class="text-xl font-semibold text-gray-800">Booking Appointment</h3>
+        <p class="mt-2 text-gray-500 text-sm">Lorem ipsum dolor sit amet consectetur  <br> elit. Itaque, doloribus alias? Unde dolores  <br>nobis aspernatur officiis quasi obcaecati dolorum. <br> elit. Itaque, doloribus alias? Unde dolores</p>
+      </div>
+    </div>
+
+    <!-- ===== SECOND ROW ===== -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6 border-2 border-blue-300">
+
+      <!-- CARD 3 -->
+      <div class="card delay-[300ms] bg-white h-64 rounded-2xl shadow-md p-6 border-2 border-blue-300
+                  hover:-translate-y-2 hover:shadow-xl transition-all opacity-0 translate-y-6">
+        <h3 class="text-xl font-semibold text-gray-800">Card 3</h3>
+        <p class="mt-2 text-gray-500 text-sm">Equal height & width.</p>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="card delay-[400ms] bg-white h-64 rounded-2xl shadow-md p-6 border-2 border-blue-300
+                  hover:-translate-y-2 hover:shadow-xl transition-all opacity-0 translate-y-6">
+        <h3 class="text-xl font-semibold text-gray-800">Card 4</h3>
+        <p class="mt-2 text-gray-500 text-sm">Equal size card.</p>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="card delay-[500ms] bg-white h-64 rounded-2xl shadow-md p-6 border-2 border-blue-300
+                  hover:-translate-y-2 hover:shadow-xl transition-all opacity-0 translate-y-6">
+        <h3 class="text-xl font-semibold text-gray-800">Card 5</h3>
+        <p class="mt-2 text-gray-500 text-sm">Equal size card.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <div class="h-20"></div>
+
+
+
+
+
+
+
+</body>
+</html>
